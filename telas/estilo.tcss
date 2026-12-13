@@ -1,0 +1,40 @@
+Screen {
+    background: #102434;
+    color: #e2edf3;
+}
+MenuPrincipal, MenuCadastros { align: center top; }
+Header { background: #193e55; }
+Footer { background: #193e55; }
+.titulo {
+    text-style: bold;
+    color: #f6b44b;
+    margin: 1 2;
+    height: auto;
+}
+.subtitulo { margin: 0 0 1 0; color: #b3c9d9; }
+.menu {
+    width: 62;
+    height: auto;
+    margin: 3 0;
+    padding: 1 3;
+    border: double #6293af;
+    background: #193548;
+}
+.menu Button { width: 100%; margin: 1 0 0 0; }
+.menu .titulo { margin: 0 0 1 0; }
+.filtros { height: auto; margin: 0 2; }
+.filtros Select { width: 22; }
+.filtros Input { width: 1fr; }
+.filtros Button { margin-left: 1; }
+.ajuda { margin: 0 2 1 2; height: auto; color: #b3c9d9; }
+DataTable { height: 1fr; margin: 0 2; border: solid #486d86; }
+#quantidade { height: auto; margin: 0 2; }
+.acoes { height: auto; margin: 1 2; }
+.acoes Button { margin-right: 1; }
+Confirmacao, Formulario { align: center middle; background: #000000 65%; }
+#dialogo { width: 70; height: auto; padding: 1 2; border: double #e9b454; background: #193548; }
+#dialogo Static { height: auto; margin: 1; }
+#formulario { width: 76; height: auto; max-height: 95%; padding: 1 2; border: double #6293af; background: #193548; }
+#campos { height: auto; max-height: 24; }
+#campos Label { margin-top: 1; }
+#erro { height: auto; color: #ffb7aa; margin-top: 1; }
